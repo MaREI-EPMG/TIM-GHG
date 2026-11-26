@@ -1,9 +1,63 @@
 [
   {
-    "CaseId": 128,
-    "CreatedOn": "2026-11-17 11:26",
+    "CaseId": 140,
+    "CreatedOn": "2026-11-23 09:24",
     "Description": "",
-    "EditedOn": "2026-11-20 01:54",
+    "EditedOn": "2026-11-23 10:05",
+    "EndingYear": "2071",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.7",
+    "Name": "BAU-ref",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "p54",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 231,
+    "RegionGroup": "SigleREG",
+    "RegionGroupId": 254,
+    "ScenarioGroup": "BAU_ref",
+    "ScenarioGroupId": 259,
+    "Solver": "cplex",
+    "SolverOptionFile": "cplex",
+    "UserName": "bsuleimenov",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 139,
+    "CreatedOn": "2026-11-20 15:45",
+    "Description": "",
+    "EditedOn": "2026-11-20 15:45",
     "EndingYear": "2071",
     "FixResultFileName": "False",
     "FixResultInfo": {
@@ -48,6 +102,60 @@
     "RegionGroupId": 254,
     "ScenarioGroup": "RFO_LED",
     "ScenarioGroupId": 245,
+    "Solver": "cplex",
+    "SolverOptionFile": "cplex",
+    "UserName": "bsuleimenov",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 128,
+    "CreatedOn": "2026-11-17 11:26",
+    "Description": "",
+    "EditedOn": "2026-11-20 17:07",
+    "EndingYear": "2071",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.7",
+    "Name": "RFO-LED2",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "p54",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 231,
+    "RegionGroup": "SigleREG",
+    "RegionGroupId": 254,
+    "ScenarioGroup": "RFO_LED-2",
+    "ScenarioGroupId": 257,
     "Solver": "cplex",
     "SolverOptionFile": "cplex",
     "UserName": "bsuleimenov",
@@ -489,7 +597,7 @@
     "CaseId": 137,
     "CreatedOn": "2026-11-16 15:54",
     "Description": "",
-    "EditedOn": "2026-11-20 08:15",
+    "EditedOn": "2026-11-20 10:48",
     "EndingYear": "2075",
     "FixResultFileName": "False",
     "FixResultInfo": {
@@ -534,6 +642,60 @@
     "RegionGroupId": 254,
     "ScenarioGroup": "TS_ref",
     "ScenarioGroupId": 256,
+    "Solver": "cplex",
+    "SolverOptionFile": "cplex",
+    "UserName": "bsuleimenov",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 138,
+    "CreatedOn": "2026-11-20 15:45",
+    "Description": "",
+    "EditedOn": "2026-11-20 17:07",
+    "EndingYear": "2071",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.7",
+    "Name": "TS-ref2",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "p54",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 231,
+    "RegionGroup": "SigleREG",
+    "RegionGroupId": 254,
+    "ScenarioGroup": "TS_ref-2",
+    "ScenarioGroupId": 258,
     "Solver": "cplex",
     "SolverOptionFile": "cplex",
     "UserName": "bsuleimenov",
